@@ -1,23 +1,22 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Imadabathuni%20Harsha%20Venkat&fontSize=42&fontColor=ffffff&fontAlignY=36&desc=AI%20Manager%20%C2%B7%20Building%20AI%20agents%20that%20do%20real%20work&descSize=18&descAlignY=56&descColor=c9e6ff&animation=fadeIn" alt="Imadabathuni Harsha Venkat" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=131315&height=150&section=header&text=Imadabathuni%20Harsha%20Venkat&fontSize=40&fontColor=F3F2EE&fontAlignY=42&desc=AI%20Manager%20%C2%B7%20Building%20AI%20agents%20that%20do%20real%20work&descSize=17&descAlignY=72&descColor=6B9BFF" alt="Imadabathuni Harsha Venkat" />
 
 <a href="https://iharsha.online/">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1500&color=38BDF8&center=true&vCenter=true&width=640&lines=AI+Manager+%40+VKollab+Technologies;Microsoft+365+agents+in+Copilot+Studio;LangGraph+%C2%B7+MCP+%C2%B7+Agentic+AI;SAP+Certified+Joule+Studio+Developer;IEEE+Published+%C2%B7+4x+Hackathon+Winner" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1800&color=2B5CFF&center=true&vCenter=true&width=620&lines=AI+Manager+%40+VKollab+Technologies;Microsoft+365+agents+in+Copilot+Studio;LangGraph+%C2%B7+MCP+%C2%B7+Agentic+AI;SAP+Certified+Joule+Studio+Developer;IEEE+Published+%C2%B7+4x+Hackathon+Winner" alt="Typing intro" />
 </a>
 
 <br/>
 
-<a href="https://iharsha.online/"><img src="https://img.shields.io/badge/Portfolio-iharsha.online-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-<a href="https://www.linkedin.com/in/harsha0101/"><img src="https://img.shields.io/badge/LinkedIn-harsha0101-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://iharsha.online/assets/docs/Imadabathuni-Harsha-Resume.pdf"><img src="https://img.shields.io/badge/Resume-PDF-EF4444?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Resume" /></a>
-<a href="mailto:imadabathuniharsha@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://iharsha.online/"><img src="https://img.shields.io/badge/Portfolio-iharsha.online-2B5CFF?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/harsha0101/"><img src="https://img.shields.io/badge/LinkedIn-harsha0101-2B5CFF?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://iharsha.online/assets/docs/Imadabathuni-Harsha-Resume.pdf"><img src="https://img.shields.io/badge/Resume-PDF-2B5CFF?style=flat-square&logo=adobeacrobatreader&logoColor=white" alt="Resume" /></a>
+<a href="mailto:imadabathuniharsha@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-2B5CFF?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
 
-<a href="https://www.credly.com/badges/92338cef-d8bd-41a8-87d6-8929d7561ea2"><img src="https://img.shields.io/badge/SAP_Certified-Joule_Studio_Developer-0FAAFF?style=flat-square&logo=sap&logoColor=white" alt="SAP Certified" /></a>
-<a href="https://ieeexplore.ieee.org/document/11747628"><img src="https://img.shields.io/badge/IEEE-Published_2026-00629B?style=flat-square&logo=ieee&logoColor=white" alt="IEEE Published" /></a>
-<img src="https://img.shields.io/badge/Hackathons-4x_First_Place-F59E0B?style=flat-square&logo=trophy&logoColor=white" alt="Hackathons" />
-<img src="https://img.shields.io/badge/Status-Open_to_Opportunities-22c55e?style=flat-square" alt="Open to opportunities" />
-<img src="https://komarev.com/ghpvc/?username=hars0101&style=flat-square&color=0ea5e9&label=Profile+Views" alt="Profile views" />
+<a href="https://www.credly.com/badges/92338cef-d8bd-41a8-87d6-8929d7561ea2"><img src="https://img.shields.io/badge/SAP_Certified-Joule_Studio_Developer-2B5CFF?style=flat-square&labelColor=131315&logo=sap&logoColor=white" alt="SAP Certified" /></a>
+<a href="https://ieeexplore.ieee.org/document/11747628"><img src="https://img.shields.io/badge/IEEE-Published_2026-2B5CFF?style=flat-square&labelColor=131315&logo=ieee&logoColor=white" alt="IEEE Published" /></a>
+<img src="https://img.shields.io/badge/Hackathons-4x_First_Place-2B5CFF?style=flat-square&labelColor=131315" alt="Hackathons" />
+<img src="https://komarev.com/ghpvc/?username=hars0101&style=flat-square&color=2B5CFF&labelColor=131315&label=Profile+Views" alt="Profile views" />
 
 </div>
 
@@ -49,42 +48,50 @@ focus:       [Copilot Studio agents, Agentic AI, LLM fine-tuning, Enterprise int
 
 ## Tech Stack
 
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=py,js,ts,php,html,css,react,nodejs,express,fastapi,flask,tailwind,bootstrap&perline=13" alt="Languages and frameworks" />
-<br/><br/>
-<img src="https://skillicons.dev/icons?i=mongodb,mysql,docker,git,github,vercel,linux,opencv,tensorflow&perline=9" alt="Data, DevOps and ML" />
-
-<br/><br/>
-
 **Microsoft 365 & Automation**<br/>
-<img src="https://img.shields.io/badge/Copilot_Studio-0078D4?style=for-the-badge&logo=microsoft&logoColor=white" alt="Copilot Studio" />
-<img src="https://img.shields.io/badge/Power_Automate-0066FF?style=for-the-badge&logo=powerautomate&logoColor=white" alt="Power Automate" />
-<img src="https://img.shields.io/badge/Microsoft_Graph-0078D4?style=for-the-badge&logo=microsoft&logoColor=white" alt="Microsoft Graph" />
-<img src="https://img.shields.io/badge/Teams-6264A7?style=for-the-badge&logo=microsoftteams&logoColor=white" alt="Teams" />
-<img src="https://img.shields.io/badge/SharePoint-0078D4?style=for-the-badge&logo=microsoftsharepoint&logoColor=white" alt="SharePoint" />
-<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI" />
+![Copilot Studio](https://img.shields.io/badge/Copilot_Studio-131315?style=flat-square&logo=microsoft&logoColor=white)
+![Power Automate](https://img.shields.io/badge/Power_Automate-131315?style=flat-square&logo=powerautomate&logoColor=white)
+![Microsoft Graph](https://img.shields.io/badge/Microsoft_Graph-131315?style=flat-square&logo=microsoft&logoColor=white)
+![Teams](https://img.shields.io/badge/Teams-131315?style=flat-square&logo=microsoftteams&logoColor=white)
+![SharePoint](https://img.shields.io/badge/SharePoint-131315?style=flat-square&logo=microsoftsharepoint&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-131315?style=flat-square&logo=powerbi&logoColor=white)
 
 **AI, Agents & LLMs**<br/>
-<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white" alt="LangGraph" />
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
-<img src="https://img.shields.io/badge/MCP-000000?style=for-the-badge&logo=anthropic&logoColor=white" alt="MCP" />
-<img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude" />
-<img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini" />
-<img src="https://img.shields.io/badge/Llama-0467DF?style=for-the-badge&logo=meta&logoColor=white" alt="Llama" />
-<img src="https://img.shields.io/badge/Qwen-615CED?style=for-the-badge" alt="Qwen" />
-<img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" />
-<img src="https://img.shields.io/badge/YOLO-111F68?style=for-the-badge&logo=ultralytics&logoColor=white" alt="YOLO" />
+![LangGraph](https://img.shields.io/badge/LangGraph-131315?style=flat-square&logo=langgraph&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-131315?style=flat-square&logo=langchain&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-131315?style=flat-square&logo=anthropic&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-131315?style=flat-square&logo=claude&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-131315?style=flat-square&logo=googlegemini&logoColor=white)
+![Llama](https://img.shields.io/badge/Llama-131315?style=flat-square&logo=meta&logoColor=white)
+![Qwen](https://img.shields.io/badge/Qwen-131315?style=flat-square)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-131315?style=flat-square&logo=huggingface&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-131315?style=flat-square&logo=opencv&logoColor=white)
+![YOLO](https://img.shields.io/badge/YOLO-131315?style=flat-square&logo=ultralytics&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-131315?style=flat-square&logo=tensorflow&logoColor=white)
 
-**Enterprise Platforms & Edge**<br/>
-<img src="https://img.shields.io/badge/SAP_Joule_Studio-0FAAFF?style=for-the-badge&logo=sap&logoColor=white" alt="SAP Joule Studio" />
-<img src="https://img.shields.io/badge/SAP_CPI-0FAAFF?style=for-the-badge&logo=sap&logoColor=white" alt="SAP CPI" />
-<img src="https://img.shields.io/badge/SAP_BTP-0FAAFF?style=for-the-badge&logo=sap&logoColor=white" alt="SAP BTP" />
-<img src="https://img.shields.io/badge/SAP_MM_/_SCM-0FAAFF?style=for-the-badge&logo=sap&logoColor=white" alt="SAP MM / SCM" />
-<img src="https://img.shields.io/badge/ServiceNow-62D84E?style=for-the-badge&logo=servicenow&logoColor=white" alt="ServiceNow" />
-<img src="https://img.shields.io/badge/NVIDIA_Jetson-76B900?style=for-the-badge&logo=nvidia&logoColor=white" alt="NVIDIA Jetson" />
+**Enterprise Platforms**<br/>
+![SAP Joule Studio](https://img.shields.io/badge/SAP_Joule_Studio-131315?style=flat-square&logo=sap&logoColor=white)
+![SAP CPI](https://img.shields.io/badge/SAP_CPI-131315?style=flat-square&logo=sap&logoColor=white)
+![SAP BTP](https://img.shields.io/badge/SAP_BTP-131315?style=flat-square&logo=sap&logoColor=white)
+![SAP MM / SCM](https://img.shields.io/badge/SAP_MM_/_SCM-131315?style=flat-square&logo=sap&logoColor=white)
+![ServiceNow](https://img.shields.io/badge/ServiceNow-131315?style=flat-square&logo=servicenow&logoColor=white)
 
-</div>
+**Applications & Deployment**<br/>
+![Python](https://img.shields.io/badge/Python-131315?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-131315?style=flat-square&logo=javascript&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-131315?style=flat-square&logo=typescript&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-131315?style=flat-square&logo=php&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-131315?style=flat-square&logo=fastapi&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-131315?style=flat-square&logo=flask&logoColor=white)
+![React](https://img.shields.io/badge/React-131315?style=flat-square&logo=react&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-131315?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-131315?style=flat-square&logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-131315?style=flat-square&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-131315?style=flat-square&logo=mysql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-131315?style=flat-square&logo=docker&logoColor=white)
+![NVIDIA Jetson](https://img.shields.io/badge/NVIDIA_Jetson-131315?style=flat-square&logo=nvidia&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-131315?style=flat-square&logo=vercel&logoColor=white)
+![Git](https://img.shields.io/badge/Git-131315?style=flat-square&logo=git&logoColor=white)
 
 ---
 
@@ -92,16 +99,16 @@ focus:       [Copilot Studio agents, Agentic AI, LLM fine-tuning, Enterprise int
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=hars0101&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&border_radius=12" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hars0101&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&border_radius=12" alt="Top languages" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=hars0101&show_icons=true&include_all_commits=true&count_private=true&bg_color=131315&title_color=6B9BFF&icon_color=2B5CFF&text_color=F3F2EE&hide_border=true&border_radius=14" alt="GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hars0101&layout=compact&langs_count=8&bg_color=131315&title_color=6B9BFF&text_color=F3F2EE&hide_border=true&border_radius=14" alt="Top languages" />
 
-<img width="80%" src="https://streak-stats.demolab.com?user=hars0101&theme=tokyonight&hide_border=true&border_radius=12" alt="Contribution streak" />
+<img width="80%" src="https://streak-stats.demolab.com?user=hars0101&background=131315&border=131315&stroke=26262A&ring=2B5CFF&fire=2B5CFF&currStreakNum=F3F2EE&sideNums=F3F2EE&currStreakLabel=6B9BFF&sideLabels=A7A59F&dates=85837D&border_radius=14" alt="Contribution streak" />
 
-<img width="96%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=hars0101&theme=tokyonight" alt="Contribution graph" />
-
-<img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=hars0101&theme=tokyonight" alt="Repos per language" />
-<img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=hars0101&theme=tokyonight" alt="Most commit language" />
-<img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=hars0101&theme=tokyonight&utcOffset=5.5" alt="Productive time" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hars0101/hars0101/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hars0101/hars0101/output/github-snake.svg" />
+  <img alt="Contribution graph animation" src="https://raw.githubusercontent.com/hars0101/hars0101/output/github-snake.svg" />
+</picture>
 
 </div>
 
@@ -110,8 +117,8 @@ focus:       [Copilot Studio agents, Agentic AI, LLM fine-tuning, Enterprise int
 ## AI & Intelligent Systems
 
 <div align="center">
-<a href="https://github.com/hars0101/Tensora-Ai"><img src="https://github-readme-stats.vercel.app/api/pin/?username=hars0101&repo=Tensora-Ai&theme=tokyonight&hide_border=true&border_radius=12" alt="Tensora AI" /></a>
-<a href="https://github.com/hars0101/haqdar-claim-whats-yours"><img src="https://github-readme-stats.vercel.app/api/pin/?username=hars0101&repo=haqdar-claim-whats-yours&theme=tokyonight&hide_border=true&border_radius=12" alt="HaqDar" /></a>
+<a href="https://github.com/hars0101/Tensora-Ai"><img src="https://github-readme-stats.vercel.app/api/pin/?username=hars0101&repo=Tensora-Ai&bg_color=131315&title_color=6B9BFF&icon_color=2B5CFF&text_color=F3F2EE&hide_border=true&border_radius=14" alt="Tensora AI" /></a>
+<a href="https://github.com/hars0101/haqdar-claim-whats-yours"><img src="https://github-readme-stats.vercel.app/api/pin/?username=hars0101&repo=haqdar-claim-whats-yours&bg_color=131315&title_color=6B9BFF&icon_color=2B5CFF&text_color=F3F2EE&hide_border=true&border_radius=14" alt="HaqDar" /></a>
 </div>
 
 <br/>
@@ -148,49 +155,35 @@ focus:       [Copilot Studio agents, Agentic AI, LLM fine-tuning, Enterprise int
 
 ## Achievements
 
-| | Event | Recognition |
-| :---: | :--- | :--- |
-| 🏆 | CodeSpark India 2025 — National Level (VXL IT × KBN College) | 1st Prize |
-| 🥇 | Innovate Andhra Hackathon 2025 — AOTMS, Vijayawada | 1st Prize |
-| 🥇 | BRAINTRAIL @ CYGNORA 2025 — WiCyS, VR Siddhartha | 1st Place |
-| 🥇 | IoT Expo — Industry-Academia Summit | Best Innovation among 100+ projects |
-| 🏅 | MIND SPRINT 2025 — PSCMR College × Brainvision Solutions | Merit Prize |
-| 🚌 | APSRTC | Presented Driver Distraction Alert System to the Executive Director |
+| Event | Recognition |
+| :--- | :--- |
+| CodeSpark India 2025 — National Level (VXL IT × KBN College) | 1st Prize |
+| Innovate Andhra Hackathon 2025 — AOTMS, Vijayawada | 1st Prize |
+| BRAINTRAIL @ CYGNORA 2025 — WiCyS, VR Siddhartha | 1st Place |
+| IoT Expo — Industry-Academia Summit | Best Innovation among 100+ projects |
+| MIND SPRINT 2025 — PSCMR College × Brainvision Solutions | Merit Prize |
+| APSRTC | Presented Driver Distraction Alert System to the Executive Director |
 
 ---
 
 ## Experience
 
-```text
-2026 – Present       AI Manager                                  VKollab Technologies
-Earlier at VKollab   SAP Techno-Functional Consultant (MM/SCM/CPI) VKollab Technologies
-Jan 2026             AI Instructor, Generative AI Workshop       Academy of Tech Masters (AOTMS)
-Jun – Aug 2025       SAP Trainee Intern (CPI, BTP)               Vani Technologies
-Nov 2024 – Feb 2025  Responsive Web Developer Intern             NxtWave
-Mar – Jun 2024       AI/ML & Web Development Intern              Infosys Springboard
-Mar – Jun 2024       Web Developer Intern                        Coding Raja Technologies
-```
-
----
-
-## Contribution Snake
-
-<div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hars0101/hars0101/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hars0101/hars0101/output/github-snake.svg" />
-  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/hars0101/hars0101/output/github-snake.svg" />
-</picture>
-</div>
+| Period | Role | Organisation |
+| :--- | :--- | :--- |
+| 2026 – Present | AI Manager | VKollab Technologies |
+| Earlier at VKollab | SAP Techno-Functional Consultant (MM, SCM, CPI) | VKollab Technologies |
+| Jan 2026 | AI Instructor, Generative AI Workshop | Academy of Tech Masters (AOTMS) |
+| Jun 2025 – Aug 2025 | SAP Trainee Intern (CPI, BTP) | Vani Technologies |
+| Nov 2024 – Feb 2025 | Responsive Web Developer Intern | NxtWave |
+| Mar 2024 – Jun 2024 | AI/ML & Web Development Intern | Infosys Springboard |
+| Mar 2024 – Jun 2024 | Web Developer Intern | Coding Raja Technologies |
 
 ---
 
 <div align="center">
 
-**Thinking about an AI assistant for your organization? I'm open to building one with you.**
+Thinking about an AI assistant for your organization? I'm open to building one with you.
 
-<a href="https://iharsha.online/"><img src="https://img.shields.io/badge/Let's_talk-iharsha.online-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Let's talk" /></a>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" alt="" />
+<a href="https://iharsha.online/"><img src="https://img.shields.io/badge/Let's_talk-iharsha.online-2B5CFF?style=flat-square&logo=googlechrome&logoColor=white" alt="Let's talk" /></a>
 
 </div>
